@@ -7,6 +7,9 @@
 
 InvoiciFly is a high-fidelity client CRM and billing manager. It demonstrates how to build robust, offline-first applications leveraging modern web APIs. It includes custom state management, dynamic stylesheet swapping, and offline synchronization features.
 
+
+![InvoiciFly (BillCraft) invoice generator](https://raw.githubusercontent.com/VIPK-GUPTA1827/portfolio/main/images/billcraft.webp)
+
 ---
 
 ## 🚀 Key Engineering Implementations
